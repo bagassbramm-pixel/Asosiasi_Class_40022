@@ -40,10 +40,13 @@ class Dosen extends Orang {
         this.nidn = nidn;
         this.mataKuliahDiajar = new ArrayList<>();
     }
+    
+    public void tambahMataKuliah(MataKuliah mataKuliah) {
+        mataKuliahDiajar.add(mataKuliah);
+    }
 
     @Override
     public void tampilkanPeran() {
-        // TODO
     }
 }
 
